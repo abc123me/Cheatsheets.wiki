@@ -1,6 +1,6 @@
 # Command formatting
-`command_name <arguments>` Eg. `ls -l -a`<br>
-`cmd >> file` - Appends command output to file<br>
+`command_name <arguments>` Eg. `ls -l -a`
+`cmd >> file` - Appends command output to file
 `cmd > file` - Writes command output to file (destroying its old contents)<br>
 `cmd1 | cmd2` - Readirects output of `cmd1` to `cmd2`
 `*` - Wildcard, substituted for a letter
